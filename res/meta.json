@@ -2,9 +2,9 @@
     "protocol": 1,
     "versions": {
         "godot": "nightly",
-        "godot_full": "4.8.rc.custom_build.83b4640d3",
+        "godot_full": "4.8.rc.custom_build.a87a55fe5",
         "rust": "1.100.1",
         "bindgen": "0.68.1"
     },
-    "created_ts": 1796748440
+    "created_ts": 1796842812
 }
