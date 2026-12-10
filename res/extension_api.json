@@ -1,11 +1,11 @@
 {
 	"header": {
 		"version_major": 4,
-		"version_minor": 8,
+		"version_minor": 9,
 		"version_patch": 0,
-		"version_status": "rc",
+		"version_status": "dev",
 		"version_build": "custom_build",
-		"version_full_name": "Godot Engine v4.8.rc.custom_build",
+		"version_full_name": "Godot Engine v4.9.dev.custom_build",
 		"precision": "single"
 	},
 	"builtin_class_sizes": [
