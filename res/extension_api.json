@@ -42431,7 +42431,25 @@
 			"is_refcounted": true,
 			"is_instantiable": true,
 			"inherits": "Resource",
-			"api_type": "core"
+			"api_type": "core",
+			"methods": [
+				{
+					"name": "generate_from_server_bus_layout",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3218959716
+				},
+				{
+					"name": "set_server_bus_layout",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3218959716
+				}
+			]
 		},
 		{
 			"name": "AudioEffect",
@@ -48747,7 +48765,27 @@
 			"is_refcounted": true,
 			"is_instantiable": false,
 			"inherits": "AudioStreamPlayback",
-			"api_type": "core"
+			"api_type": "core",
+			"methods": [
+				{
+					"name": "get_playback",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 181698536,
+					"return_value": {
+						"type": "AudioStreamPlayback"
+					},
+					"arguments": [
+						{
+							"name": "stream_index",
+							"type": "int",
+							"meta": "int32"
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "AudioStreamPlayer",
@@ -71745,6 +71783,31 @@
 					]
 				},
 				{
+					"name": "is_shadow",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2240911060,
+					"return_value": {
+						"type": "bool"
+					}
+				},
+				{
+					"name": "set_shadow",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2586408642,
+					"arguments": [
+						{
+							"name": "shadow",
+							"type": "bool"
+						}
+					]
+				},
+				{
 					"name": "get_offset",
 					"is_const": false,
 					"is_vararg": false,
@@ -71951,6 +72014,85 @@
 							"type": "RID"
 						}
 					]
+				},
+				{
+					"name": "get_font_size",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3905245786,
+					"return_value": {
+						"type": "int",
+						"meta": "int32"
+					}
+				},
+				{
+					"name": "set_font_size",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1286410249,
+					"arguments": [
+						{
+							"name": "font_size",
+							"type": "int",
+							"meta": "int32"
+						}
+					]
+				},
+				{
+					"name": "get_outline_size",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3905245786,
+					"return_value": {
+						"type": "int",
+						"meta": "int32"
+					}
+				},
+				{
+					"name": "set_outline_size",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1286410249,
+					"arguments": [
+						{
+							"name": "outline_size",
+							"type": "int",
+							"meta": "int32"
+						}
+					]
+				},
+				{
+					"name": "get_shadow_offset",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3341600327,
+					"return_value": {
+						"type": "Vector2"
+					}
+				},
+				{
+					"name": "set_shadow_offset",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 743155724,
+					"arguments": [
+						{
+							"name": "shadow_offset",
+							"type": "Vector2"
+						}
+					]
 				}
 			],
 			"properties": [
@@ -71983,6 +72125,12 @@
 					"name": "outline",
 					"setter": "set_outline",
 					"getter": "is_outline"
+				},
+				{
+					"type": "bool",
+					"name": "shadow",
+					"setter": "set_shadow",
+					"getter": "is_shadow"
 				},
 				{
 					"type": "Vector2",
@@ -72031,6 +72179,24 @@
 					"name": "font",
 					"setter": "set_font",
 					"getter": "get_font"
+				},
+				{
+					"type": "int",
+					"name": "font_size",
+					"setter": "set_font_size",
+					"getter": "get_font_size"
+				},
+				{
+					"type": "int",
+					"name": "outline_size",
+					"setter": "set_outline_size",
+					"getter": "get_outline_size"
+				},
+				{
+					"type": "Vector2",
+					"name": "shadow_offset",
+					"setter": "set_shadow_offset",
+					"getter": "get_shadow_offset"
 				}
 			]
 		},
@@ -80300,6 +80466,30 @@
 							"type": "enum::ConeTwistJoint3D.Param"
 						}
 					]
+				},
+				{
+					"name": "get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
+				},
+				{
+					"name": "get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
 				}
 			],
 			"properties": [
@@ -90850,6 +91040,28 @@
 					]
 				},
 				{
+					"name": "ScreenHingeStatus",
+					"is_bitfield": false,
+					"values": [
+						{
+							"name": "SCREEN_HINGE_STATUS_CLOSED",
+							"value": 0
+						},
+						{
+							"name": "SCREEN_HINGE_STATUS_FULLY_OPEN",
+							"value": 1
+						},
+						{
+							"name": "SCREEN_HINGE_STATUS_PARTIALLY_OPEN",
+							"value": 2
+						},
+						{
+							"name": "SCREEN_HINGE_STATUS_UNKNOWN",
+							"value": 3
+						}
+					]
+				},
+				{
 					"name": "SensorOrientation",
 					"is_bitfield": false,
 					"values": [
@@ -91166,6 +91378,10 @@
 						{
 							"name": "WINDOW_EVENT_OUTPUT_MAX_LINEAR_VALUE_CHANGED",
 							"value": 9
+						},
+						{
+							"name": "WINDOW_EVENT_HINGE_STATUS_CHANGED",
+							"value": 10
 						}
 					]
 				},
@@ -92971,6 +93187,20 @@
 					}
 				},
 				{
+					"name": "clipboard_set_image",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 532598488,
+					"arguments": [
+						{
+							"name": "image",
+							"type": "Image"
+						}
+					]
+				},
+				{
 					"name": "clipboard_get_image",
 					"is_const": true,
 					"is_vararg": false,
@@ -93355,6 +93585,45 @@
 					"hash": 133818562,
 					"return_value": {
 						"type": "enum::DisplayServer.ScreenOrientation"
+					},
+					"arguments": [
+						{
+							"name": "screen",
+							"type": "int",
+							"meta": "int32",
+							"default_value": "-1"
+						}
+					]
+				},
+				{
+					"name": "screen_get_hinge_state",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1798774769,
+					"return_value": {
+						"type": "enum::DisplayServer.ScreenHingeStatus"
+					},
+					"arguments": [
+						{
+							"name": "screen",
+							"type": "int",
+							"meta": "int32",
+							"default_value": "-1"
+						}
+					]
+				},
+				{
+					"name": "screen_get_hinge_angle",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 909105437,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
 					},
 					"arguments": [
 						{
@@ -104281,6 +104550,50 @@
 					]
 				},
 				{
+					"name": "get_class_icon",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 483876146,
+					"return_value": {
+						"type": "Texture2D"
+					},
+					"arguments": [
+						{
+							"name": "class",
+							"type": "String"
+						},
+						{
+							"name": "fallback",
+							"type": "String",
+							"default_value": "\"\""
+						}
+					]
+				},
+				{
+					"name": "get_object_icon",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3653518355,
+					"return_value": {
+						"type": "Texture2D"
+					},
+					"arguments": [
+						{
+							"name": "object",
+							"type": "Object"
+						},
+						{
+							"name": "fallback",
+							"type": "String",
+							"default_value": "\"\""
+						}
+					]
+				},
+				{
 					"name": "edit_resource",
 					"is_const": false,
 					"is_vararg": false,
@@ -107843,6 +108156,18 @@
 							"type": "Resource"
 						}
 					]
+				},
+				{
+					"name": "_replaces_source",
+					"is_const": true,
+					"is_static": false,
+					"is_required": false,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 36873697,
+					"return_value": {
+						"type": "bool"
+					}
 				}
 			]
 		},
@@ -120989,6 +121314,31 @@
 					}
 				},
 				{
+					"name": "set_use_missing_glyph",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2586408642,
+					"arguments": [
+						{
+							"name": "use_missing_glyph",
+							"type": "bool"
+						}
+					]
+				},
+				{
+					"name": "get_use_missing_glyph",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 36873697,
+					"return_value": {
+						"type": "bool"
+					}
+				},
+				{
 					"name": "set_force_autohinter",
 					"is_const": false,
 					"is_vararg": false,
@@ -122706,6 +123056,12 @@
 					"name": "modulate_color_glyphs",
 					"setter": "set_modulate_color_glyphs",
 					"getter": "is_modulate_color_glyphs"
+				},
+				{
+					"type": "bool",
+					"name": "use_missing_glyph",
+					"setter": "set_use_missing_glyph",
+					"getter": "get_use_missing_glyph"
 				},
 				{
 					"type": "int",
@@ -134455,6 +134811,30 @@
 					"is_static": false,
 					"is_virtual": false,
 					"hash": 3218959716
+				},
+				{
+					"name": "get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
+				},
+				{
+					"name": "get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
 				}
 			]
 		},
@@ -142778,6 +143158,30 @@
 							"type": "enum::HingeJoint3D.Flag"
 						}
 					]
+				},
+				{
+					"name": "get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
+				},
+				{
+					"name": "get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
 				}
 			]
 		},
@@ -159040,6 +159444,18 @@
 				},
 				{
 					"type": "int",
+					"name": "generate_probes_subdiv",
+					"setter": "set_generate_probes",
+					"getter": "get_generate_probes"
+				},
+				{
+					"type": "CameraAttributesPractical,CameraAttributesPhysical",
+					"name": "camera_attributes",
+					"setter": "set_camera_attributes",
+					"getter": "get_camera_attributes"
+				},
+				{
+					"type": "int",
 					"name": "environment_mode",
 					"setter": "set_environment_mode",
 					"getter": "get_environment_mode"
@@ -159061,18 +159477,6 @@
 					"name": "environment_custom_energy",
 					"setter": "set_environment_custom_energy",
 					"getter": "get_environment_custom_energy"
-				},
-				{
-					"type": "CameraAttributesPractical,CameraAttributesPhysical",
-					"name": "camera_attributes",
-					"setter": "set_camera_attributes",
-					"getter": "get_camera_attributes"
-				},
-				{
-					"type": "int",
-					"name": "generate_probes_subdiv",
-					"setter": "set_generate_probes",
-					"getter": "get_generate_probes"
 				},
 				{
 					"type": "LightmapGIData",
@@ -227530,6 +227934,24 @@
 					]
 				},
 				{
+					"name": "pin_joint_get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "joint_make_hinge",
 					"is_const": false,
 					"is_vararg": false,
@@ -227648,6 +228070,42 @@
 					]
 				},
 				{
+					"name": "hinge_joint_get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "hinge_joint_get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "joint_make_slider",
 					"is_const": false,
 					"is_vararg": false,
@@ -227723,6 +228181,42 @@
 					]
 				},
 				{
+					"name": "slider_joint_get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "slider_joint_get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "joint_make_cone_twist",
 					"is_const": false,
 					"is_vararg": false,
@@ -227794,6 +228288,42 @@
 						{
 							"name": "param",
 							"type": "enum::PhysicsServer3D.ConeTwistJointParam"
+						}
+					]
+				},
+				{
+					"name": "cone_twist_joint_get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "cone_twist_joint_get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
 						}
 					]
 				},
@@ -228047,6 +228577,42 @@
 					"hash": 3909263396,
 					"return_value": {
 						"type": "Quaternion"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "generic_6dof_joint_get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "generic_6dof_joint_get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
 					},
 					"arguments": [
 						{
@@ -231304,6 +231870,25 @@
 					]
 				},
 				{
+					"name": "_pin_joint_get_applied_force",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "_joint_make_hinge",
 					"is_const": false,
 					"is_static": false,
@@ -231466,6 +232051,44 @@
 					]
 				},
 				{
+					"name": "_hinge_joint_get_applied_force",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "_hinge_joint_get_applied_torque",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "_joint_make_slider",
 					"is_const": false,
 					"is_static": false,
@@ -231544,6 +232167,44 @@
 					]
 				},
 				{
+					"name": "_slider_joint_get_applied_force",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "_slider_joint_get_applied_torque",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "_joint_make_cone_twist",
 					"is_const": false,
 					"is_static": false,
@@ -231618,6 +232279,44 @@
 						{
 							"name": "param",
 							"type": "enum::PhysicsServer3D.ConeTwistJointParam"
+						}
+					]
+				},
+				{
+					"name": "_cone_twist_joint_get_applied_force",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "_cone_twist_joint_get_applied_torque",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
 						}
 					]
 				},
@@ -231789,6 +232488,44 @@
 					"hash": 3909263396,
 					"return_value": {
 						"type": "Quaternion"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "_generic_6dof_joint_get_applied_force",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					},
+					"arguments": [
+						{
+							"name": "joint",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "_generic_6dof_joint_get_applied_torque",
+					"is_const": true,
+					"is_static": false,
+					"is_required": true,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 866169185,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
 					},
 					"arguments": [
 						{
@@ -233926,6 +234663,18 @@
 							"type": "enum::PinJoint3D.Param"
 						}
 					]
+				},
+				{
+					"name": "get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
 				}
 			]
 		},
@@ -237103,6 +237852,31 @@
 					}
 				},
 				{
+					"name": "set_search_bar_highlights_enabled",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2586408642,
+					"arguments": [
+						{
+							"name": "enabled",
+							"type": "bool"
+						}
+					]
+				},
+				{
+					"name": "is_search_bar_highlights_enabled",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 36873697,
+					"return_value": {
+						"type": "bool"
+					}
+				},
+				{
 					"name": "set_search_bar_fuzzy_search_enabled",
 					"is_const": false,
 					"is_vararg": false,
@@ -237303,6 +238077,12 @@
 					"name": "search_bar_min_item_count",
 					"setter": "set_search_bar_min_item_count",
 					"getter": "get_search_bar_min_item_count"
+				},
+				{
+					"type": "bool",
+					"name": "search_bar_highlights_enabled",
+					"setter": "set_search_bar_highlights_enabled",
+					"getter": "is_search_bar_highlights_enabled"
 				},
 				{
 					"type": "bool",
@@ -287301,6 +288081,30 @@
 							"type": "enum::SliderJoint3D.Param"
 						}
 					]
+				},
+				{
+					"name": "get_applied_force",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
+				},
+				{
+					"name": "get_applied_torque",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1740695150,
+					"return_value": {
+						"type": "float",
+						"meta": "float"
+					}
 				}
 			]
 		},
@@ -297578,6 +298382,31 @@
 					}
 				},
 				{
+					"name": "set_use_missing_glyph",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2586408642,
+					"arguments": [
+						{
+							"name": "use_missing_glyph",
+							"type": "bool"
+						}
+					]
+				},
+				{
+					"name": "get_use_missing_glyph",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 36873697,
+					"return_value": {
+						"type": "bool"
+					}
+				},
+				{
 					"name": "set_force_autohinter",
 					"is_const": false,
 					"is_vararg": false,
@@ -297949,6 +298778,12 @@
 					"name": "modulate_color_glyphs",
 					"setter": "set_modulate_color_glyphs",
 					"getter": "is_modulate_color_glyphs"
+				},
+				{
+					"type": "bool",
+					"name": "use_missing_glyph",
+					"setter": "set_use_missing_glyph",
+					"getter": "get_use_missing_glyph"
 				},
 				{
 					"type": "int",
@@ -308861,6 +309696,41 @@
 					"hash": 3218959716
 				},
 				{
+					"name": "font_set_use_missing_glyph",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1265174801,
+					"arguments": [
+						{
+							"name": "font_rid",
+							"type": "RID"
+						},
+						{
+							"name": "use_missing_glyph",
+							"type": "bool"
+						}
+					]
+				},
+				{
+					"name": "font_get_use_missing_glyph",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 4155700596,
+					"return_value": {
+						"type": "bool"
+					},
+					"arguments": [
+						{
+							"name": "font_rid",
+							"type": "RID"
+						}
+					]
+				},
+				{
 					"name": "font_set_force_autohinter",
 					"is_const": false,
 					"is_vararg": false,
@@ -314132,6 +315002,43 @@
 					"is_vararg": false,
 					"is_virtual": true,
 					"hash": 3218959716
+				},
+				{
+					"name": "_font_set_use_missing_glyph",
+					"is_const": false,
+					"is_static": false,
+					"is_required": false,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 1265174801,
+					"arguments": [
+						{
+							"name": "font_rid",
+							"type": "RID"
+						},
+						{
+							"name": "use_missing_glyph",
+							"type": "bool"
+						}
+					]
+				},
+				{
+					"name": "_font_get_use_missing_glyph",
+					"is_const": true,
+					"is_static": false,
+					"is_required": false,
+					"is_vararg": false,
+					"is_virtual": true,
+					"hash": 4155700596,
+					"return_value": {
+						"type": "bool"
+					},
+					"arguments": [
+						{
+							"name": "font_rid",
+							"type": "RID"
+						}
+					]
 				},
 				{
 					"name": "_font_set_force_autohinter",
@@ -357559,6 +358466,19 @@
 							"type": "float"
 						}
 					]
+				},
+				{
+					"name": "hinge_status_changed",
+					"arguments": [
+						{
+							"name": "status",
+							"type": "int"
+						},
+						{
+							"name": "angle",
+							"type": "float"
+						}
+					]
 				}
 			],
 			"properties": [
@@ -363944,6 +364864,39 @@
 					]
 				},
 				{
+					"name": "open_file",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2787318851,
+					"return_value": {
+						"type": "enum::Error"
+					},
+					"arguments": [
+						{
+							"name": "path",
+							"type": "String"
+						},
+						{
+							"name": "zip64",
+							"type": "bool",
+							"default_value": "false"
+						},
+						{
+							"name": "permissions",
+							"type": "bitfield::FileAccess.UnixPermissionFlags",
+							"default_value": "420"
+						},
+						{
+							"name": "modified_time",
+							"type": "int",
+							"meta": "uint64",
+							"default_value": "0"
+						}
+					]
+				},
+				{
 					"name": "write_file",
 					"is_const": false,
 					"is_vararg": false,
@@ -364140,6 +365093,10 @@
 			"type": "ClassDB"
 		},
 		{
+			"name": "GDExtensionManager",
+			"type": "GDExtensionManager"
+		},
+		{
 			"name": "TextServerManager",
 			"type": "TextServerManager"
 		},
@@ -364202,10 +365159,6 @@
 		{
 			"name": "EngineDebugger",
 			"type": "EngineDebugger"
-		},
-		{
-			"name": "GDExtensionManager",
-			"type": "GDExtensionManager"
 		},
 		{
 			"name": "ResourceUID",
