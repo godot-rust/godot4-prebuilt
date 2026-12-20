@@ -26,3 +26,5 @@ pub mod version_4_5;
 pub mod version_4_6;
 #[path = "4.7/mod.rs"]
 pub mod version_4_7;
+#[path = "4.8/mod.rs"]
+pub mod version_4_8;
