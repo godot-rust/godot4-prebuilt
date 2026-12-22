@@ -202715,6 +202715,14 @@
 						{
 							"name": "PLANE_SEMANTIC_LABEL_TABLE",
 							"value": 5
+						},
+						{
+							"name": "PLANE_SEMANTIC_LABEL_DOOR",
+							"value": 6
+						},
+						{
+							"name": "PLANE_SEMANTIC_LABEL_WINDOW",
+							"value": 7
 						}
 					]
 				}
@@ -203209,6 +203217,17 @@
 			],
 			"methods": [
 				{
+					"name": "supports_archetypes",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 36873697,
+					"return_value": {
+						"type": "bool"
+					}
+				},
+				{
 					"name": "supports_capability",
 					"is_const": false,
 					"is_vararg": false,
@@ -203463,6 +203482,23 @@
 					"hash": 3814569979,
 					"return_value": {
 						"type": "RID"
+					},
+					"arguments": [
+						{
+							"name": "spatial_snapshot",
+							"type": "RID"
+						}
+					]
+				},
+				{
+					"name": "get_snapshot_archetypes",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3192676292,
+					"return_value": {
+						"type": "typeddictionary::int;Array"
 					},
 					"arguments": [
 						{
@@ -203952,6 +203988,50 @@
 			]
 		},
 		{
+			"name": "OpenXRSpatialFilterArchetype",
+			"is_refcounted": true,
+			"is_instantiable": true,
+			"inherits": "OpenXRStructureBase",
+			"api_type": "core",
+			"methods": [
+				{
+					"name": "set_archetype_id",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 1286410249,
+					"arguments": [
+						{
+							"name": "archetype_id",
+							"type": "int",
+							"meta": "uint64"
+						}
+					]
+				},
+				{
+					"name": "get_archetype_id",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3905245786,
+					"return_value": {
+						"type": "int",
+						"meta": "uint64"
+					}
+				}
+			],
+			"properties": [
+				{
+					"type": "int",
+					"name": "archetype_id",
+					"setter": "set_archetype_id",
+					"getter": "get_archetype_id"
+				}
+			]
+		},
+		{
 			"name": "OpenXRSpatialMarkerTrackingCapability",
 			"is_refcounted": false,
 			"is_instantiable": true,
@@ -204348,6 +204428,24 @@
 					"return_value": {
 						"type": "OpenXRStructureBase"
 					}
+				},
+				{
+					"name": "has_structure_type",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3067735520,
+					"return_value": {
+						"type": "bool"
+					},
+					"arguments": [
+						{
+							"name": "structure_type",
+							"type": "int",
+							"meta": "uint64"
+						}
+					]
 				},
 				{
 					"name": "_get_header",
@@ -290361,6 +290459,26 @@
 			"is_instantiable": true,
 			"inherits": "Node3D",
 			"api_type": "core",
+			"enums": [
+				{
+					"name": "CollideMode",
+					"is_bitfield": false,
+					"values": [
+						{
+							"name": "COLLIDE_MODE_JOINT",
+							"value": 0
+						},
+						{
+							"name": "COLLIDE_MODE_INSIDE",
+							"value": 1
+						},
+						{
+							"name": "COLLIDE_MODE_CHAIN",
+							"value": 2
+						}
+					]
+				}
+			],
 			"methods": [
 				{
 					"name": "get_skeleton",
@@ -290592,6 +290710,31 @@
 					}
 				},
 				{
+					"name": "set_collide_mode",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 717252161,
+					"arguments": [
+						{
+							"name": "collide_mode",
+							"type": "enum::SpringBoneCollision3D.CollideMode"
+						}
+					]
+				},
+				{
+					"name": "get_collide_mode",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 4276497290,
+					"return_value": {
+						"type": "enum::SpringBoneCollision3D.CollideMode"
+					}
+				},
+				{
 					"name": "set_inside",
 					"is_const": false,
 					"is_vararg": false,
@@ -290635,6 +290778,12 @@
 					"name": "mid_height",
 					"setter": "set_mid_height",
 					"getter": "get_mid_height"
+				},
+				{
+					"type": "int",
+					"name": "collide_mode",
+					"setter": "set_collide_mode",
+					"getter": "get_collide_mode"
 				},
 				{
 					"type": "bool",
@@ -290686,6 +290835,31 @@
 					}
 				},
 				{
+					"name": "set_collide_mode",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 717252161,
+					"arguments": [
+						{
+							"name": "collide_mode",
+							"type": "enum::SpringBoneCollision3D.CollideMode"
+						}
+					]
+				},
+				{
+					"name": "get_collide_mode",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 4276497290,
+					"return_value": {
+						"type": "enum::SpringBoneCollision3D.CollideMode"
+					}
+				},
+				{
 					"name": "set_inside",
 					"is_const": false,
 					"is_vararg": false,
@@ -290717,6 +290891,12 @@
 					"name": "radius",
 					"setter": "set_radius",
 					"getter": "get_radius"
+				},
+				{
+					"type": "int",
+					"name": "collide_mode",
+					"setter": "set_collide_mode",
+					"getter": "get_collide_mode"
 				},
 				{
 					"type": "bool",
@@ -297740,6 +297920,30 @@
 							"type": "enum::Mesh.PrimitiveType"
 						}
 					]
+				},
+				{
+					"name": "get_vertex_count",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3905245786,
+					"return_value": {
+						"type": "int",
+						"meta": "int32"
+					}
+				},
+				{
+					"name": "get_index_count",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 3905245786,
+					"return_value": {
+						"type": "int",
+						"meta": "int32"
+					}
 				},
 				{
 					"name": "add_vertex",
